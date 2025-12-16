@@ -4,3 +4,4 @@ X_train.npy
 scaler.save
 lstm_autoencoder.keras
 venv/
+__pycache__/

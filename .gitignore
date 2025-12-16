@@ -1,0 +1,6 @@
+anomaly_results.csv
+synthetic_data.csv
+X_train.csv
+scaler.save
+lstm_autoencoder.keras
+venv/

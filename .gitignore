@@ -1,6 +1,6 @@
 anomaly_results.csv
 synthetic_data.csv
-X_train.csv
+X_train.npy
 scaler.save
 lstm_autoencoder.keras
 venv/
